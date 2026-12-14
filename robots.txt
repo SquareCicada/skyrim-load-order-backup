@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://squarecicada.github.io/skyrim-load-order-backup/sitemap.xml
